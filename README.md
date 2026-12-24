@@ -20,6 +20,7 @@ _All dates are in MM/DD/YY format_
 ### All Releases
 
 - [1x-SpongeBob_NTSC](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-SpongeBob_NTSC) - 12/24/26
+- [1x-SpongeBob_Desharpen](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-SpongeBob_Desharpen) - 12/24/26
 - [1x-ATLA_Restore_V2](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore_V2) - 12/24/26
 - [1x-ATLA_Restore](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore) - 12/21/26
 - [1x-AniRestore](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-AniRestore) - 02/05/26
