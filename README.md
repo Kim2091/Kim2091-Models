@@ -12,13 +12,14 @@ Please consider donating to help fund development (and keep me housed)!
 
 _All dates are in MM/DD/YY format_
 
-### 🎉 Latest Release: [1x-ATLA_Restore](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore)
-**Released:** 12/21/26
+### 🎉 Latest Release: [1x-ATLA_Restore_V2](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore_V2)
+**Released:** 12/24/26
 
 ---
 
 ### All Releases
 
+- [1x-ATLA_Restore_V2](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore_V2) - 12/24/26
 - [1x-ATLA_Restore](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-ATLA_Restore) - 12/21/26
 - [1x-AniRestore](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-AniRestore) - 02/05/26
 - [1x-DeBink_TFDAT](https://github.com/Kim2091/Kim2091-Models/releases/tag/1x-DeBink_TFDAT) - 01/24/26
